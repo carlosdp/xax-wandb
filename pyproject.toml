@@ -1,0 +1,11 @@
+[project]
+name = "xax-wandb"
+version = "0.1.0"
+description = "Weights & Biases logger for the K-Scale ksim/xax humanoid RL library"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "wandb[media]>=0.21.1",
+    "xax>=0.4.1",
+]
+
